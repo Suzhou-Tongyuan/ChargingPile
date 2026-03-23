@@ -1,7 +1,7 @@
-﻿block DAB_control_externalC
+block DAB_control_externalC
 
     annotation(
-     __MWORKS(ExternalFunctionBlock),
+     __MWORKS(ExternalFunctionBlock,version="26.1.3"),
      Icon(coordinateSystem(extent = { {-100.0, -100.0}, {100.0, 100.0} },
           preserveAspectRatio = false,
           initialScale = 0.1,

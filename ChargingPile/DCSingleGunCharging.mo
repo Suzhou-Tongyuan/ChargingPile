@@ -1,11 +1,11 @@
-﻿model DCSingleGunCharging "单枪充电"
+model DCSingleGunCharging "直流单枪充电"
   annotation(Diagram(coordinateSystem(extent={{-100,-100},{100,100}},
 grid={2,2})),experiment(Algorithm=Euler,InlineIntegrator=false,InlineStepSize=false,Interval=1e-06,StartTime=0,StopTime=2,Tolerance=1e-10,IntegratorStep=1e-06,StoreEventValue=0),__MWORKS(ContinueSimConfig(SaveContinueFile="false",SaveBeforeStop="false",NumberBeforeStop=1,FixedContinueInterval="false",ContinueIntervalLength=0.666667,ContinueTimeVector),ResultViewerManager(resultViewers={
 ResultViewer(name="DCsingle", executeTrigger=executeTrigger.SimulationStarted, commands={
 CreatePlot(id=4, position=[0, 0, 2046, 1209], y=["variableResistor.v"], x_display_unit="s", y_display_units=["V"], y_axis=[1], legend_layout=7, legend_frame=True, left_title_type=2, bottom_title_type=2, right_title_type=2, fix_time_range_value=6.95294e-310),
 CreatePlot(id=4, position=[0, 0, 2046, 1209], y=["variableResistor.LossPower"], x_display_unit="s", y_display_units=["kW"], y_axis=[1], legend_layout=7, legend_frame=True, left_title_type=2, left_title="[kW]", bottom_title_type=2, right_title_type=2, fix_time_range_value=6.95294e-310, sub_plot=[3, 1]),
 CreatePlot(id=4, position=[0, 0, 2046, 1209], y=["variableResistor.i"], x_display_unit="s", y_display_units=["A"], y_axis=[1], legend_layout=7, legend_frame=True, left_title_type=2, bottom_title_type=2, right_title_type=2, fix_time_range_value=6.95294e-310, sub_plot=[2, 1])})
-})),Icon(coordinateSystem(extent={{-100,-100},{100,100}},
+}),version="26.1.3"),Icon(coordinateSystem(extent={{-100,-100},{100,100}},
 grid={2,2})));
   TYUtility.SignalRouting.Goto Vdc(redeclare Modelica.Blocks.Interfaces.RealInput u) 
     annotation (Placement(transformation(origin={466,184.6057},
